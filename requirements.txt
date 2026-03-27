@@ -1,0 +1,57 @@
+# Soft Skills Evaluation System - Data Preparation
+# Requirements pour la préparation des données
+# Python 3.11+
+
+# Core ML/DL
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Image Processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+audioread>=3.0.0
+
+# Data Processing
+pandas>=2.0.0
+tqdm>=4.66.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# API (emotion model)
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Détection d'émotions vidéo (remplace ResNet18 pour l'API)
+deepface>=0.0.79
+tensorflow>=2.15.0
+tf-keras>=2.20.0
+
+# Dashboard (training + test)
+flask>=3.0.0
+
+# Tests API
+httpx>=0.27.0
+
+# Webcam temps réel : capture micro pour analyse voix
+sounddevice>=0.4.6
+
+# Optional: GPU acceleration for audio
+# numba>=0.58.0  # Décommenter si problème avec librosa
+
+# Development
+ipython>=8.12.0
+jupyter>=1.0.0
+ipykernel>=6.25.0
